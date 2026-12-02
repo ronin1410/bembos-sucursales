@@ -1,0 +1,39 @@
+/* Paleta inspirada en la marca: azul y amarillo */
+:root {
+    --bembos-azul: #0a2d8f;
+    --bembos-azul-oscuro: #061d5e;
+    --bembos-amarillo: #ffc20e;
+}
+
+.navbar-bembos { background: var(--bembos-azul); }
+.footer-bembos { background: var(--bembos-azul-oscuro); }
+
+.logo-bembos {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 34px; height: 34px; border-radius: 50%;
+    background: var(--bembos-amarillo); color: var(--bembos-azul);
+    font-weight: 800;
+}
+
+.text-bembos { color: var(--bembos-azul) !important; }
+
+.btn-bembos {
+    background: var(--bembos-amarillo); color: var(--bembos-azul);
+    font-weight: 600; border: none;
+}
+.btn-bembos:hover, .btn-bembos:focus { background: #e6ad00; color: var(--bembos-azul-oscuro); }
+
+.card-header-bembos {
+    background: var(--bembos-azul); color: #fff;
+    border-bottom: 4px solid var(--bembos-amarillo);
+}
+
+.table-bembos th {
+    background: var(--bembos-azul) !important; color: #fff !important;
+    font-weight: 500; white-space: nowrap;
+}
+
+.stat-card { border-left: 4px solid var(--bembos-amarillo) !important; }
+
+.btn-check:checked + .btn-outline-success,
+.btn-check:checked + .btn-outline-danger { color: #fff; }
